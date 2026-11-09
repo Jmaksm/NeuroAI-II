@@ -179,10 +179,7 @@ footer{max-width:760px;margin:0 auto;padding:32px 24px 48px;font-family:system-u
 <!-- ============ HOME ============ -->
 <section class="page" id="home" aria-labelledby="home-title">
   <div class="wrap">
-    <img
-  src="./part-ii-weeks-9-to-14.png"
-  alt="Part II: weeks 9 to 14"
-  style="max-width: 100%; height: auto;">
+    <img src="homepage-header-part2.jpeg" alt="Part II: weeks 9 to 14, over a pastel illustration of neurons and immune-like cells" style="display:block;width:100%;aspect-ratio:16/6;object-fit:cover;object-position:center;border-radius:6px;margin:0 0 40px">
     <div class="hero">
       <h1 id="home-title">Julia's GENED 1201 Learning Hub</h1>
       <p class="lede">Foundations of NeuroAI</p>
@@ -198,7 +195,7 @@ footer{max-width:760px;margin:0 auto;padding:32px 24px 48px;font-family:system-u
       </a>
       <a class="card" href="#week10">
         <p class="t">Week 10</p>
-        <p class="d">Loading&hellip;</p>
+        <p class="d">Metacognition, consciousness, and the practice quiz.</p>
         <p class="s">Open week →</p>
       </a>
       <div class="soon">More weeks will appear here as the course goes on.</div>
@@ -427,9 +424,121 @@ footer{max-width:760px;margin:0 auto;padding:32px 24px 48px;font-family:system-u
 <section class="page" id="week10" aria-labelledby="w10-title">
   <div class="wrap">
     <p class="meta">Week 10 · Fall 2026</p>
-    <h1 id="w10-title">Week 10</h1>
-    <p class="q">Loading&hellip;</p>
-    <p>This week's page is being prepared. Its content will appear here once the lecture materials are added.</p>
+    <h1 id="w10-title">Meta Cognition and Consciousness</h1>
+    <p class="q">How does an intelligent system represent and access its own internal states?</p>
+    <p>Our introspections about what we see and know, how we reason, and why we act are not necessarily accurate. This week asks what introspection can and cannot tell us, how confidence is represented, and what consciousness might mean for machines.</p>
+    <div class="sec">
+      <h2>Part 1: Introspection is not always accurate</h2>
+      <h3>Perception: change blindness</h3>
+      <p>People believe they would notice changes to a scene that they actually miss. You miss changes when you are not paying attention to them. This is an access failure combined with a metacognitive error about perception.</p>
+      <h3>Memory: meta-memory</h3>
+      <p>People do not estimate how much their memory will fade. They think memory is stable when it is not. Information that is easy to access right now creates an illusion of competence. Evidence suggests people cannot directly assess memory strength, so metamemory judgments are inferences (Schwartz, Benjamin, &amp; Bjork, 1997).</p>
+      <div class="eg"><strong>Example</strong>A highlighted passage feels learned because it is easy to see again, even if you could not recall it later.</div>
+      <h3>Choice: post-hoc rationalization</h3>
+      <p>People can explain a choice without being aware of its real cause. The same pattern has been shown with voting positions.</p>
+      <h3>Attitudes: implicit associations</h3>
+      <p>Implicit attitudes are measured with the Implicit Association Test (IAT). Pairing words that match an association is faster than pairing them when the categories are swapped (Greenwald, McGhee, &amp; Schwartz, 1998). Our attitudes and biases can shape behavior without our awareness.</p>
+      <div class="panel"><p><strong>Key point.</strong> Most brain processing happens outside conscious awareness. Our introspections about ourselves are constructed, not directly accessed.</p></div>
+    </div>
+    <div class="sec">
+      <h2>Part 2: Metacognition and internal confidence</h2>
+      <p>Metacognition is thinking about your own thinking, including how confident you are. Confidence judgments have been associated with the frontal pole.</p>
+      <p>Large language models (LLMs) show a similar problem. Three findings from the lecture:</p>
+      <ul class="clean">
+        <li>When they verbalize confidence, they tend to be overconfident, possibly imitating human patterns of expressing confidence.</li>
+        <li>As capability scales up, calibration and failure prediction improve, but are still far from ideal.</li>
+        <li>Consistency across multiple responses and better aggregation strategies can help reduce overconfidence.</li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h2>Part 3: Access vs. phenomenal consciousness</h2>
+      <div class="eg"><strong>Access consciousness</strong>Information available for reasoning, reporting, and guiding behavior.</div>
+      <div class="eg"><strong>Phenomenal consciousness</strong>What it is like to have an experience.</div>
+    </div>
+    <div class="sec">
+      <h2>Part 4: Global workspace theory</h2>
+      <p>Perceptual contents handled by localized processors become conscious only when they are widely broadcast to other processors across the brain.</p>
+      <p>On top of a deep hierarchy of specialized modules sits a global neuronal workspace with limited capacity. It evolved to select a piece of information, hold it over time, and share it across modules. Whichever representation wins the competition for this workspace is what we call conscious. Consciousness is the temporary dominance of a thought over other mental processes, so it can guide a broad range of behavior.</p>
+      <p>The lecture's method is contrastive: compare brain activity when a stimulus is seen and when it is not.</p>
+      <ul class="clean">
+        <li>No single brain area is the consciousness area.</li>
+        <li>The fronto-parietal network may help transfer sensory information between modules.</li>
+        <li>Proposed mechanisms include the frontal cortex, re-entrant thalamocortical dynamics, gamma synchrony, NMDA synapses, and a thalamic hub.</li>
+      </ul>
+      <p>Take-home: researchers broadly agree on the framework but are still working out the next steps, at many different scales.</p>
+    </div>
+    <div class="sec">
+      <h2>Part 5: Can AI systems be conscious?</h2>
+      <div class="eg"><strong>Computational functionalism</strong>Algorithms and information processing, not the physical substrate, underlie consciousness. On this view, AI could be conscious.</div>
+      <div class="eg"><strong>Biological naturalism</strong>Conscious states are higher-level, irreducible properties of lower-level neurobiological states (Searle, 2017). On this view, consciousness depends on biology.</div>
+      <div class="eg"><strong>Panpsychism</strong>Consciousness is a ubiquitous feature of matter. Everything is conscious in its own way, including things like rocks.</div>
+      <p>A key question is how a machine could be designed with access consciousness and self-monitoring. Such a machine might act as if it were phenomenally conscious. But is it?</p>
+    </div>
+    <div class="sec">
+      <h2>Glossary</h2>
+      <dl class="gloss">
+        <div><dt>Introspection</dt><dd>Access to your own perceptions, memories, and reasons. Not always accurate.</dd></div>
+        <div><dt>Metacognition</dt><dd>Thinking about your own thinking, including judging your confidence.</dd></div>
+        <div><dt>Meta-memory</dt><dd>Your beliefs about how well you remember and how memory changes over time.</dd></div>
+        <div><dt>Change blindness</dt><dd>Missing changes to a scene while believing you would have noticed them.</dd></div>
+        <div><dt>Illusion of competence</dt><dd>Feeling you know something because it is easy to access right now.</dd></div>
+        <div><dt>Post-hoc rationalization</dt><dd>Explaining a choice without awareness of its real cause.</dd></div>
+        <div><dt>Implicit attitude</dt><dd>An association measured indirectly, for example with the Implicit Association Test.</dd></div>
+        <div><dt>Calibration</dt><dd>How well stated confidence matches actual accuracy.</dd></div>
+        <div><dt>Access consciousness</dt><dd>Information available for reasoning, reporting, and action.</dd></div>
+        <div><dt>Phenomenal consciousness</dt><dd>What it is like to have an experience.</dd></div>
+        <div><dt>Global workspace</dt><dd>A limited-capacity arena where one representation wins and is broadcast to other processors.</dd></div>
+        <div><dt>Computational functionalism</dt><dd>The view that algorithms and information processing, not substrate, underlie consciousness.</dd></div>
+        <div><dt>Biological naturalism</dt><dd>The view that consciousness depends on neurobiological states.</dd></div>
+        <div><dt>Panpsychism</dt><dd>The view that consciousness is a ubiquitous feature of matter.</dd></div>
+      </dl>
+    </div>
+    <div class="sec">
+      <h2>Check yourself</h2>
+      <h3>Facts to know</h3>
+      <div class="check">
+        <div>What is access consciousness vs. phenomenal consciousness?</div>
+        <div>What evidence suggests we do not have accurate access to all our internal processes?</div>
+        <div>What is metacognition capacity, and how has it been measured?</div>
+        <div>What is global workspace theory?</div>
+        <div>What are computational functionalism and biological naturalism, and what does each imply for AI consciousness?</div>
+      </div>
+      <h3>Questions to think about</h3>
+      <div class="check">
+        <div>Many people worry about AI consciousness without a framework for the news. What one thing would you tell them to help interpret claims that AI is conscious?</div>
+        <div>Where do you stand on whether AI can be conscious? Which reasons do you find most or least compelling? Do you think we can ever know?</div>
+      </div>
+    </div>
+    <div class="sec">
+      <h2>Sources</h2>
+      <ol class="src">
+        <li>Schwartz, B. L., Benjamin, A. S., &amp; Bjork, R. A. (1997). The inferential and experiential bases of metamemory. <em>Current Directions in Psychological Science.</em></li>
+        <li>Greenwald, A. G., McGhee, D. E., &amp; Schwartz, J. L. K. (1998). Measuring individual differences in implicit cognition: The Implicit Association Test. <em>Journal of Personality and Social Psychology.</em></li>
+        <li>Searle, J. R. (2017). Biological naturalism. In S. Schneider &amp; M. Velmans (Eds.), <em>The Blackwell Companion to Consciousness.</em></li>
+        <li>Baars, B. J. (1988). <em>A Cognitive Theory of Consciousness.</em> Cambridge University Press.</li>
+        <li>Project Implicit, Harvard University. Implicit Association Test (online).</li>
+      </ol>
+    </div>
+    <div class="sec"><h2>Practice quiz: reasoning models and attention</h2></div>
+    <p>Two questions, three parts each. Keyword answers are below.</p>
+    <div class="sec">
+      <h2>Question 1: LLM vs. LRM</h2>
+      <div class="panel"><p>A classic large language model and a large reasoning model can have the exact same architecture. So what is different? (a) Name one way an LRM's training differs from a classic LLM's. (b) What is an example of a verifiable domain? (c) Why would these be helpful for training LRMs?</p></div>
+      <ul class="clean">
+        <li><strong>(a)</strong> Reinforcement learning for reasoning</li>
+        <li><strong>(b)</strong> Math, code with tests, logic puzzles</li>
+        <li><strong>(c)</strong> Clean reward signal</li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h2>Question 2: Attention across fields</h2>
+      <div class="panel"><p>Different disciplines use the word attention, but not for exactly the same thing. (a) What does self-attention mean in a transformer? (b) In the Psych/Neuro fields, all forms of attention share a key feature. What is it? (c) Give one way the Psych/Neuro version of attention relates to the functions of an agent harness.</p></div>
+      <ul class="clean">
+        <li><strong>(a)</strong> Each token weighs every other token</li>
+        <li><strong>(b)</strong> Selection: prioritizing some information over others</li>
+        <li><strong>(c)</strong> Both select what gets into limited capacity: the harness picks context for the model, and attention picks inputs for the brain</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -437,7 +546,7 @@ footer{max-width:760px;margin:0 auto;padding:32px 24px 48px;font-family:system-u
   <div class="wrap">
     <p class="meta">Flashcards · Week 9</p>
     <h1 id="fc-title">Flashcards</h1>
-    <p class="q">14 cards: 8 lecture questions and 6 key terms. Tap a card to see the answer.</p>
+    <p class="q">24 cards across Week 9 and Week 10. Tap a card to see the answer.</p>
     <div class="fc-grid">
       <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 9 · Lecture question</span><p class="fc-q">What does a harness do on top of a base LLM or LRM?</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">Tracks goals, delivers the right context at each step, calls tools, draws on memory, and checks results.</p></div></div></div></div>
       <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 9 · Lecture question</span><p class="fc-q">How is a large reasoning model different from a classic LLM?</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">An LLM predicts the next token. An LRM is trained with reinforcement learning to produce extended reasoning before answering.</p></div></div></div></div>
@@ -453,6 +562,16 @@ footer{max-width:760px;margin:0 auto;padding:32px 24px 48px;font-family:system-u
       <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 9 · Key term</span><p class="fc-q">Working memory</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">A limited, flexible store that holds information needed for the current task.</p></div></div></div></div>
       <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 9 · Key term</span><p class="fc-q">Fluid intelligence</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">The ability to reason and solve novel problems without relying on prior knowledge.</p></div></div></div></div>
       <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 9 · Key term</span><p class="fc-q">Test-time compute</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">Computation spent when answering, such as generating hidden reasoning tokens, rather than one quick pass.</p></div></div></div></div>
+      <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 10 · Lecture question</span><p class="fc-q">What is access consciousness vs. phenomenal consciousness?</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">Access: information available for reasoning, reporting, and behavior. Phenomenal: what it is like to have an experience.</p></div></div></div></div>
+      <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 10 · Lecture question</span><p class="fc-q">What evidence suggests we lack accurate access to our internal processes?</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">Change blindness, the illusion of competence in memory, post-hoc rationalization of choices, and implicit attitudes.</p></div></div></div></div>
+      <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 10 · Lecture question</span><p class="fc-q">What is metacognition capacity, and how has it been measured?</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">The ability to monitor your own thoughts and confidence. Measured by comparing stated confidence to accuracy: calibration and failure prediction.</p></div></div></div></div>
+      <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 10 · Lecture question</span><p class="fc-q">What is global workspace theory?</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">Information becomes conscious when widely broadcast. A limited-capacity workspace selects one winning representation and shares it across modules.</p></div></div></div></div>
+      <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 10 · Lecture question</span><p class="fc-q">What are computational functionalism and biological naturalism, and what does each imply for AI consciousness?</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">Functionalism: algorithms and information processing, not substrate, produce consciousness, so AI could be conscious. Biological naturalism: consciousness depends on neurobiology.</p></div></div></div></div>
+      <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 10 · Key term</span><p class="fc-q">Illusion of competence</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">Feeling you know something because it is easy to access right now, even when memory is weak.</p></div></div></div></div>
+      <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 10 · Key term</span><p class="fc-q">Calibration</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">How well stated confidence matches actual accuracy. LLMs tend to be overconfident.</p></div></div></div></div>
+      <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 10 · Key term</span><p class="fc-q">Implicit attitude</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">An association measured indirectly, for example with the Implicit Association Test, which can differ from stated beliefs.</p></div></div></div></div>
+      <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 10 · Key term</span><p class="fc-q">Panpsychism</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">Consciousness is a ubiquitous feature of matter. Everything is conscious in its own way.</p></div></div></div></div>
+      <div class="fc" role="button" tabindex="0"><div class="fc-in"><div class="fc-face"><div><span class="fc-tag">Week 10 · Key term</span><p class="fc-q">Metacognition</p></div><span class="fc-hint">Tap to flip</span></div><div class="fc-face fc-back"><div><span class="fc-tag">Answer</span><p class="fc-a">Thinking about your own thinking, including how confident you are in it.</p></div></div></div></div>
     </div>
   </div>
 </section>
@@ -534,7 +653,7 @@ footer{max-width:760px;margin:0 auto;padding:32px 24px 48px;font-family:system-u
   updateProgress();
 
   /* Highlight key terms with pastel strips, like a crayon mark */
-  var TERMS = ["Large reasoning model","Large language model","Test-time compute","Reinforcement learning","Dorsal attention network","Default network","Multiple-demand","Attentional episodes","Chain of thought","Greedy decoding","Verifiable domain","Self-attention","Fluid intelligence","Working memory","Cognitive control","Context window","Domain-general","Domain-specific","Harness","Agent","Attention","LRM","LLMs","LLM","MD system","Subgoals","Attentional episode"];
+  var TERMS = ["Large reasoning model","Large language model","Test-time compute","Reinforcement learning","Dorsal attention network","Default network","Multiple-demand","Attentional episodes","Chain of thought","Greedy decoding","Verifiable domain","Self-attention","Fluid intelligence","Working memory","Cognitive control","Context window","Domain-general","Domain-specific","Harness","Agent","Attention","LRM","LLMs","LLM","MD system","Subgoals","Attentional episode","Introspection","Introspections","Metacognition","Meta-memory","Metamemory","Change blindness","Illusion of competence","Post-hoc rationalization","Implicit Association Test","Implicit attitude","Implicit attitudes","Access consciousness","Phenomenal consciousness","Consciousness","Global workspace","Global workspace theory","Computational functionalism","Biological naturalism","Panpsychism","Calibration","Overconfidence","Overconfident","Failure prediction","Self-monitoring","Frontal pole","Fronto-parietal network","Gamma synchrony","Thalamic hub","NMDA synapses","Global neuronal workspace"];
   var rx = new RegExp("\\b(" + TERMS.slice().sort(function(a,b){return b.length - a.length;}).map(function(t){return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");}).join("|") + ")\\b", "gi");
   var skip = {H1:1, H2:1, H3:1, SVG:1, SCRIPT:1, STYLE:1, MARK:1, A:1, SUMMARY:1, EM:1};
   var walker = document.createTreeWalker(document.querySelector("main"), NodeFilter.SHOW_TEXT);
